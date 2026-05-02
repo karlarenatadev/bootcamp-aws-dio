@@ -2,6 +2,8 @@
 
 Este projeto apresenta uma arquitetura de dados para análise de textos (reviews e feedbacks), utilizando serviços da AWS para ingestão, processamento, análise com inteligência artificial e visualização de dados.
 
+![Arquitetura do Projeto](./arquitetura-aws-dio.png)
+
 ---
 
 ## 🎯 Objetivo
@@ -56,15 +58,19 @@ Usuário → S3 (RAW)
 ## 💡 Decisões de Arquitetura
 
 ### Por que usar AWS Lambda?
+
 Utilizado para orquestração baseada em eventos, reduzindo custo e eliminando a necessidade de manter servidores ativos continuamente.
 
 ### Por que usar EC2?
+
 Necessário para lidar com processamento mais pesado e uso de bibliotecas que não são ideais em ambientes serverless.
 
 ### Por que usar EBS?
+
 Fornece armazenamento de baixa latência para leitura e escrita durante o processamento na EC2.
 
 ### Por que usar S3?
+
 Alta durabilidade, escalabilidade e baixo custo, ideal para construção de Data Lake.
 
 ---
